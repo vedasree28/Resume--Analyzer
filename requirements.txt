@@ -1,0 +1,7 @@
+streamlit
+PyPDF2
+python-docxpip 
+streamlit
+pdfminer.six
+sentence-transformers
+scikit-learn
